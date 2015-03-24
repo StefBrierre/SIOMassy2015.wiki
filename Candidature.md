@@ -1,4 +1,4 @@
-La candidature passe par les états suivants :
+La candidature passe par les états suivants. Les états finaux sont en gras.
 <pre>enregistrée par le candidat (0) → validée, en attente de traitement (1) → 
     <b>refusée</b> (2)| 
     (convoqué (3) → 
